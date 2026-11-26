@@ -31,10 +31,13 @@ student-manager/
 需要 JDK 8 及以上。在项目根目录执行:
 
 ```bash
-# 1. 编译(注意指定 UTF-8,否则中文会乱码)
+# 1. 先建输出目录(JDK 8 的 javac 要求 -d 指定的目录必须已存在)
+mkdir out
+
+# 2. 编译(注意指定 UTF-8,否则中文会乱码)
 javac -encoding UTF-8 -d out src/IF/*.java
 
-# 2. 运行
+# 3. 运行
 java -cp out IF.Test
 ```
 

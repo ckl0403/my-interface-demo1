@@ -8,7 +8,7 @@ public class StudentOpertor {
           students.add(new Student("小七","男",88));
            students.add(new Student("小东","男",93));
     }
-    private StudentManger manger=new fangan1();
+    private StudentManger manger=new fangan2();
     public void useStudent(){
         manger.printStudentInfo(students);
         manger.printAvgScore(students);

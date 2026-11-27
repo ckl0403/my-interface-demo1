@@ -27,7 +27,7 @@ public class fangan2 implements StudentManger {
             }
             
         }
-        System.out.println("班级平均分："+sum/students.size() );
+        System.out.println("班级平均分："+(sum+min+max)/(students.size()-2));
         System.out.println("班级最高分："+max );
         System.out.println("班级最低分："+min );
     }
